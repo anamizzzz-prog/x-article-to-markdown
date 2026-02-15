@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">X Article → MD</h1>
+
+    <div id="status" class="status">
+      <span id="status-text">Checking page...</span>
+    </div>
+
+    <div id="preview" class="preview hidden">
+      <div class="preview-title" id="preview-title"></div>
+      <div class="preview-meta" id="preview-meta"></div>
+    </div>
+
+    <div id="actions" class="actions hidden">
+      <button id="btn-copy" class="btn btn-primary">
+        📋 Copy to Clipboard
+      </button>
+      <button id="btn-save" class="btn btn-secondary">
+        💾 Save as .md File
+      </button>
+    </div>
+
+    <div id="error" class="error hidden">
+      <p id="error-text"></p>
+    </div>
+
+    <div id="not-article" class="not-article hidden">
+      <p>このページはX記事ではありません。</p>
+      <p class="hint">X記事のページを開いてください<br>(x.com/{user}/status/{id})</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

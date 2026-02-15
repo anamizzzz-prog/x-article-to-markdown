@@ -1,0 +1,25 @@
+X Article to Markdown lets you copy and save X (formerly Twitter) Articles as clean Markdown files.
+
+FEATURES
+- Automatically detects X Article pages
+- Extracts title, author, date, and full article body
+- Converts rich formatting (headings, bold, images) to Markdown
+- One-click copy to clipboard
+- Download as .md file
+
+OUTPUT FORMAT
+Generates Markdown with YAML frontmatter (title, author, date, source URL). Works seamlessly with Obsidian, Notion, Hugo, and any Markdown-compatible tool.
+
+SUPPORTED SITES
+- x.com
+- twitter.com
+
+PRIVACY
+- No data collection whatsoever
+- No external server communication
+- All processing happens locally in your browser
+
+HOW TO USE
+1. Open an X Article page
+2. Click the extension icon in the toolbar
+3. Choose "Copy to Clipboard" or "Save as .md File"
